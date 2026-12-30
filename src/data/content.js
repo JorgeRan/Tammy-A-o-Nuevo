@@ -32,12 +32,16 @@ Te amo muchísimo, Pekas. ❤️`,
 
 // Drop your photos/videos into /public/media and reference them here.
 // "type" is "image" or "video". Each item can have an optional "caption".
+// "withBase" prefixes paths with the site's base URL, so links keep working when
+// deployed under a subpath (e.g. GitHub Pages project sites like /repo-name/).
+const withBase = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
+
 export const media = [
-  { type: "image", src: "/media/memory-01.jpg", caption: "" },
-  { type: "video", src: "/media/memory-02.mp4", caption: "" },
-  { type: "video", src: "/media/memory-03.mp4", caption: "" },
-  { type: "image", src: "/media/memory-04.jpg", caption: "" },
-  { type: "video", src: "/media/memory-05.mp4", caption: "" },
-  { type: "image", src: "/media/memory-06.png", caption: "" },
-  { type: "video", src: "/media/memory-07.mp4", caption: "" },
+  { type: "image", src: withBase("/media/memory-01.jpg"), caption: "" },
+  { type: "video", src: withBase("/media/memory-02.mp4"), caption: "" },
+  { type: "video", src: withBase("/media/memory-03.mp4"), caption: "" },
+  { type: "image", src: withBase("/media/memory-04.jpg"), caption: "" },
+  { type: "video", src: withBase("/media/memory-05.mp4"), caption: "" },
+  { type: "image", src: withBase("/media/memory-06.png"), caption: "" },
+  { type: "video", src: withBase("/media/memory-07.mp4"), caption: "" },
 ];

@@ -55,3 +55,22 @@ npm run build
 
 This outputs a static site to `dist/`, which you can deploy anywhere that
 serves static files (GitHub Pages, Netlify, Vercel, etc.).
+
+## Deploying to GitHub Pages
+
+This repo is set up to auto-deploy via [.github/workflows/deploy.yml](.github/workflows/deploy.yml):
+on every push to `main`, it builds the site and publishes `dist/` to GitHub Pages.
+
+**One-time setup** (if you haven't already):
+
+1. On GitHub, go to the repo's **Settings → Pages**.
+2. Under **Build and deployment → Source**, select **GitHub Actions** (not
+   "Deploy from a branch").
+3. Push to `main` (or go to the **Actions** tab and run the "Deploy to GitHub
+   Pages" workflow manually). The site will be published at
+   `https://<your-username>.github.io/<repo-name>/`.
+
+If you rename or fork this repo, update the `base` path in
+[vite.config.js](vite.config.js) to match the new repo name (it must be
+`/your-repo-name/`), otherwise the page will load blank because assets will
+be requested from the wrong path.
