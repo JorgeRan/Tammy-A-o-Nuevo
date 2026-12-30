@@ -1,0 +1,67 @@
+.photo-slot {
+  position: absolute;
+  width: 140px;
+}
+
+.photo-frame {
+  margin: 0;
+  background: #fffdf8;
+  padding: 10px 10px 28px;
+  border-radius: 4px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  width: 100%;
+  cursor: zoom-in;
+  transition: box-shadow 0.3s ease;
+}
+
+.photo-frame:hover {
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.photo-frame__image-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(135deg, #2b2440, #1a1630);
+  overflow: hidden;
+  position: relative;
+  border-radius: 2px;
+}
+
+.photo-frame__image-wrap img,
+.photo-frame__image-wrap video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-frame__placeholder {
+  display: none;
+  position: absolute;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.photo-frame figcaption {
+  text-align: center;
+  font-family: "Caveat", "Segoe Script", cursive;
+  font-size: 1.05rem;
+  color: #3a3a3a;
+  margin-top: 8px;
+  letter-spacing: 0.3px;
+}
+
+@media (max-width: 900px) {
+  .photo-slot {
+    width: 110px;
+  }
+  .photo-frame {
+    padding: 8px 8px 22px;
+  }
+  .photo-frame figcaption {
+    font-size: 0.9rem;
+  }
+}
