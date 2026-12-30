@@ -1,4 +1,4 @@
-# Happy New Year, Tammy 💌
+# Happy New Year
 
 A little New Year's web letter: a sealed envelope in the center that opens
 into a full letter, surrounded by a floating orbit of your photos and videos
