@@ -35,7 +35,7 @@ function App() {
       <Sky />
 
       <header className="app__header">
-        <p className="app__eyebrow">Un pequeño regalo para</p>
+        <p className="app__eyebrow">Un pequeño regalito para</p>
         <h2 className="app__title">{names.to}</h2>
         <Countdown onReachZero={() => setCelebrating(true)} />
       </header>
